@@ -1,0 +1,50 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# Karate
+karate.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Test Reports
+test-output/
+target/karate-reports/
+target/surefire-reports/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# .NET (dotnet cache files)
+*.dotnetUserLevelCache
+*.IsDockerContainer.dotnetUserLevelCache
